@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 // make.fun — JSON Lines Sum Sprint: sum the integer `amount` field and count it.
 //
 // One run per test case: that case is the only file at /input/<id>.in (or the
